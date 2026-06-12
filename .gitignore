@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets - NEVER commit these
+.env
+*.json.key
+service-account*.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
